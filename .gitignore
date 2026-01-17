@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Large Files
+*.csv
+*.zip
+*.xls
+*.xlsx
+data_cache/
+
+# Generated Assets
+assets/india_states.geojson
+
+# Backups
+project_backup.zip
+uidai_backup/
+
+# Environment
+.env
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
